@@ -100,6 +100,7 @@ const TAGS = {
     // Communauté
     "communaute": "communaute",
     "communauté": "communaute",
+    "information": "communaute",
     "gemeinschaft": "communaute",
     "publikation" : "communaute",
     "comunita": "communaute",
