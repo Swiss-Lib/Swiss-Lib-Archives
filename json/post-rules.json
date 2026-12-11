@@ -45,6 +45,10 @@
       "_comment": "[Swiss-Lib] [Emploi] Bibliothécaire Documentaliste Archiviste Spécialiste des disciplines de Droit",
       "hidden": true
     },
+      "Week-of-Mon-20261207/000429": {
+      "_comment": "[Swiss-Lib] LIBREAS CfP #50: Umzüge, Umbauten, Bestandsumsetzungen",
+      "hidden": true
+    },
     "Week-of-Mon-20260518/000007": {
       "_comment": "Soirée du GRBV - Prix romand de bibliothéconomie 2025",
       "category": "evenements"
@@ -204,6 +208,10 @@
       "Week-of-Mon-20261130/000406": {
       "_comment": "[Swiss-Lib] Programme 2027 Bibliothèque de Vevey",
       "category": "communaute"
+    },
+      "Week-of-Mon-20261207/000430": {
+      "_comment": "[Swiss-Lib] LIBREAS CfP #50: Umzüge, Umbauten, Bestandsumsetzungen",
+      "category": "recherches"
     },
     "Week-of-Mon-20260713/000086": {
       "_comment": "[Swiss-Lib] Swiss-Lib post from laura.kindler at hesav.ch requires approval",
