@@ -4,6 +4,11 @@
         "category": "Catégorie forcée",
         "rename": "Titre à afficher à la place"
     },
+      "posts": {
+    "Week-of-Mon-20261221/000453": {
+      "_comment": "Supprimer mail, liens non-conformes",
+      "hidden": true
+    },
   "posts": {
     "Week-of-Mon-20260427/000000": {
       "_comment": "TEST 30.04 - Nouvelle version Swiss-Lib",
